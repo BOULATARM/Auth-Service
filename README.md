@@ -221,3 +221,17 @@ distributed integration testing.
 
 Master Big Data and Data Science
 Microservices Course - Academic Year 2026/2027
+
+## Integration Contracts
+
+The following documents define the service interfaces
+and integration requirements:
+
+| Contract | Description |
+|---|---|
+| [REST API](docs/API_CONTRACT.md) | Endpoints, schemas and business rules |
+| [Security](docs/SECURITY_CONTRACT.md) | User JWT, OAuth2, introspection and TLS |
+| [Kafka Events](docs/EVENTS.md) | Event schemas and publication behavior |
+
+The contracts distinguish source-audited behavior,
+previous test evidence and pending collective integration.
